@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MerchMatch – group orders for official merch</title>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;800&family=Manrope:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css"></head>
+<body>
+<header class="top"><a class="logo" href="#">MerchMatch</a>
+  <input id="search" type="search" placeholder="Search artist, member or item" aria-label="Search merch">
+  <nav><a href="#shop">Group orders</a><a href="#cart">My orders <span id="cartCount"></span></a><a href="#ai">Ask AI</a><a href="#shipping">Shipping</a></nav></header>
+<section class="hero"><h1>Want one member? Split the set.</h1>
+  <p>Find buyers who want the other items in the same official set, queue for sold‑out members, and ship everything together.</p></section>
+<main id="shop"><div class="tabs" id="tabs"></div><div class="grid" id="grid"></div></main>
+<section id="cart" class="cart"><h2>My orders</h2>
+  <p>Enter your name to see the slots you hold and the waiting lists you’re on.</p>
+  <form id="cartForm"><input id="cartName" placeholder="Your name" required><button class="btn">Show my orders</button></form>
+  <div id="cartList"></div></section>
+<section id="ai" class="ai"><h2>Not sure where to start?</h2>
+  <p>Tell the assistant who or what you want. It checks every open slot and waiting list for you.</p>
+  <form id="aiForm"><input id="wish" placeholder="e.g. I only want Giselle and anything Lando" required><button class="btn">Find my slots</button></form>
+  <pre id="aiOut"></pre></section>
+<section id="shipping" class="ship"><h2>FIND YOUR SHIPPING COORDINATOR!</h2>
+  <p>Send every checkout to one coordinator from your state. They hold your items for up to 30 days, then post them in one parcel.</p>
+  <div class="coords" id="coords"></div>
+  <form id="lookup"><input id="lookupName" placeholder="Your name" required><button class="btn">Show my held items</button></form>
+  <ul id="held"></ul></section>
+<dialog id="modal"><div id="modalBody"></div></dialog>
+<div id="toast" role="status"></div>
+<script src="app.js"></script></body></html>

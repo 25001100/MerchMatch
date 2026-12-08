@@ -1,0 +1,5 @@
+K-pop|1|ARMAGEDDON: THE 1ST ALBUM|AESPA|120.0|Weverse Shop|https://shop.weverse.io|AESPAPIC.avif|Karina;Winter;Giselle;Ningning
+K-pop|2|DREAM AFTER DREAM JEWEL CASE VER.|NCT DREAM|245.0|Weverse Shop|https://shop.weverse.io|NCTDREAMPIC.jpg|Mark;Renjun;Jeno;Haechan;Jaemin;Chenle;Jisung
+K-pop|3|INVITATION: LUCKY DRAW KEYRING|LE SSERAFIM|150.0|Weverse Shop|https://shop.weverse.io|LSFPIC.jpg|Chaewon;Sakura;Yunjin;Kazuha;Eunchae
+F1|4|FORMULA 1: RETRO SET|F1|380.0|F1 Store|https://f1store.formula1.com|F1SHIRT.avif|T-shirt;Shorts
+K-pop|5|CORTIS: BIRTHDAY BALL KEYRING|CORTIS|160.0|Weverse Shop|https://shop.weverse.io|CORBALLPIC.jpg|Blue;Yellow;Pink;White
